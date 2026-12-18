@@ -161,7 +161,7 @@ folds: 100   folds with T_k < S_k: 100
 
 ## Analysis log and provenance
 
-Every analysis was defined in the analysis log and committed before it was run, and its results were committed separately; the definitions, the commit record and an English guide are in [`analysis_log/`](analysis_log/README.md). [`PROVENANCE.md`](PROVENANCE.md) describes how this repository was selected from the authors' working repository and which two files differ from it.
+Every analysis was defined in the analysis log and committed before it was run, and its results were committed separately; the definitions, the commit record and an English guide are in [`analysis_log/`](analysis_log/README.md). [`PROVENANCE.md`](PROVENANCE.md) describes how this repository was selected from the authors' working repository and which three files differ from it.
 
 ## File-name glossary
 
