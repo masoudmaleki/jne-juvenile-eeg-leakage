@@ -1,0 +1,100 @@
+# Y özet raporu (v1, 2026-12-04)
+
+Tanım: CLAUDE.md "Y TANIMLARI" (commit f8dd968; sonuçlardan önce). Ayrıntılar: Y1–Y9 raporları ve sonuç CSV'leri, YF_dogrulama, Y_sure, Y_ara_rapor.
+AUC = 20 tekrarın kişi AUC ortalaması; GA = sınıf içi tabakalı kişi bootstrap'ı (model yeniden eğitilmez); p = (k + 1)/(N + 1).
+
+## Ana sayılar
+
+| Analiz | Ana sayı | %95 GA | p (N) |
+|---|---|---|---|
+| Y1a: sg vs cg; S111; uzun blok B | AUC 0.766 | 0.690–0.832 | 0.0010 (1000) |
+| Y1b: sg vs cg; S111; göz kapalı epoklar (C1 + C2) B | AUC 0.686 | 0.612–0.751 | 0.0050 (200) |
+| Y1c: sg vs cg; S111; göz açık epoklar (O1 + O2) B | AUC 0.732 | 0.652–0.801 | 0.0050 (200) |
+| Y1d: sg vs cg; S111; bütün epoklar B | AUC 0.758 | 0.686–0.818 | 0.0050 (200) |
+| Y1e: sg vs cg; S111; uzun blok A | AUC 0.836 | 0.756–0.901 | 0.0050 (200) |
+| Y2: (sg + sg2) vs cg; S135; uzun blok B | AUC 0.661 | 0.584–0.730 | 0.0010 (1000) |
+| Y3b: kaynak sg2 vs cg (90); uzun blok B; hedef sg 45 | AUC 0.567 | 0.478–0.662 | 0.095 (200) |
+| Y4a: yalnız yaş + saat + EMG; L2 LR | AUC 0.658 | 0.553–0.751 | — (—) |
+| Y4b: uzun blok B + üç değişken (her zaman içeride); SVC | AUC 0.754 | 0.679–0.817 | — (—) |
+| Y4c: uzun blok B, kontrollerde arındırılmış (pipeline içinde); SVC | AUC 0.745 | 0.674–0.807 | 0.0050 (200) |
+| Y8a: uzun blok B; C bloğu çıkarılmış (384) | AUC 0.708 | 0.624–0.784 | 0.0050 (200) |
+| Y8b: uzun blok B; yalnız A bloğu (128) | AUC 0.550 | 0.465–0.632 | 0.104 (200) |
+| Y3: S̄ (sg vs cg, aynı katlar) | 0.769 | 0.704–0.831 | — |
+| Y3: T̄ (held-out cg vs sg2) | 0.586 | 0.466–0.699 | 0.094 (1000) |
+| Y3: Δ = S̄ − T̄ | 0.183 | 0.071–0.303 | bootstrap 0.0020 |
+| Y3: TRR | 0.319 | -0.130–0.731 | — |
+| Y3b: T̄ ters (held-out cg vs sg) | 0.523 | 0.454–0.595 | 0.403 (200) |
+| Y3b: Δ / TRR | 0.045 / 0.344 | Δ -0.052–0.143 | bootstrap 0.193 |
+| Y4 fark Y4b − Y4a | 0.096 | -0.002–0.197 | — |
+| Y4 fark Y4b − Y1a | -0.012 | -0.035–0.011 | — |
+| Y6_kanal_svc_yok | AUC 0.766 | 0.690–0.832 | — |
+| Y6_kanal_lr_yok | AUC 0.763 | 0.681–0.834 | — |
+| Y6_kanal_svc_var | AUC 0.746 | 0.669–0.811 | — |
+| Y6_kanal_lr_var | AUC 0.718 | 0.637–0.796 | — |
+| Y6_bolge_svc_yok | AUC 0.669 | 0.579–0.752 | — |
+| Y6_bolge_lr_yok | AUC 0.592 | 0.494–0.682 | — |
+| Y6_bolge_svc_var | AUC 0.690 | 0.605–0.771 | — |
+| Y6_bolge_lr_var | AUC 0.584 | 0.485–0.676 | — |
+| Y6_global_svc_yok | AUC 0.663 | 0.571–0.751 | — |
+| Y6_global_lr_yok | AUC 0.488 | 0.385–0.585 | — |
+| Y6_global_svc_var | AUC 0.672 | 0.583–0.763 | — |
+| Y6_global_lr_var | AUC 0.486 | 0.385–0.583 | — |
+| Y6_ref_roi14_lr | AUC 0.562 | 0.469–0.653 | — |
+| Y9 N1 RF (5 kat) | satır AUC 0.860, kişi AUC 0.907 | karıştırılmış satır AUC 0.768 (0.696–0.833) | — |
+| Y9 N1 SVM (5 kat) | satır AUC 0.844, kişi AUC 0.878 | karıştırılmış satır AUC 0.730 (0.667–0.792) | — |
+| Y9 N2 RF (5 kat) | satır AUC 0.848, kişi AUC 0.897 | karıştırılmış satır AUC 0.730 (0.635–0.823) | — |
+| Y9 N2 SVM (5 kat) | satır AUC 0.808, kişi AUC 0.858 | karıştırılmış satır AUC 0.661 (0.570–0.759) | — |
+| Y7 küme beta - (1 kanal; C oranı 1.00) | g -0.56; tepe t -2.94 | — | 0.064 (5000) |
+| Y7 küme delta + (1 kanal; C oranı 1.00) | g 0.56; tepe t 2.91 | — | 0.065 (5000) |
+| Y7 küme theta - (2 kanal; C oranı 1.00) | g -0.57; tepe t -3.00 | — | 0.040 (5000) |
+| Y7b küme beta - (1 kanal; C oranı 1.00) | g -0.58; tepe t -3.02 | — | 0.060 (5000) |
+| Y7b küme delta + (4 kanal; C oranı 0.50) | g 0.67; tepe t 3.41 | — | 0.016 (5000) |
+| Y7b küme delta + (1 kanal; C oranı 1.00) | g 0.57; tepe t 2.98 | — | 0.062 (5000) |
+| Y7c küme alpha - (1 kanal; C oranı 0.00) | g -0.70; tepe t -2.94 | — | 0.039 (5000) |
+| Y7c küme alpha - (1 kanal; C oranı 0.00) | g -0.69; tepe t -2.93 | — | 0.039 (5000) |
+| Y7c küme beta + (19 kanal; C oranı 0.47) | g 0.72; tepe t 3.24 | — | 0.0082 (5000) |
+| Y7c küme beta + (1 kanal; C oranı 0.00) | g 0.63; tepe t 2.66 | — | 0.101 (5000) |
+| Y5 cg: Spearman: skor ~ kayıt tarihi (gün) | 0.126 | -0.139–0.391 | betimsel 0.314 |
+| Y5 cg: Spearman: skor ~ kayıt saati | -0.077 | -0.313–0.186 | betimsel 0.538 |
+| Y5 cg: Spearman: skor ~ yaş | 0.269 | 0.037–0.477 | betimsel 0.029 |
+| Y5 sg: Spearman: skor ~ kayıt tarihi (gün) | 0.066 | -0.234–0.382 | betimsel 0.666 |
+| Y5 sg: Spearman: skor ~ kayıt saati | -0.221 | -0.487–0.079 | betimsel 0.144 |
+| Y5 sg: Spearman: skor ~ yaş | -0.037 | -0.334–0.258 | betimsel 0.808 |
+| Y5 sg2: Spearman: skor ~ kayıt tarihi (gün) | 0.254 | -0.147–0.589 | betimsel 0.231 |
+| Y5 sg2: Spearman: skor ~ kayıt saati | 0.242 | -0.165–0.608 | betimsel 0.255 |
+| Y5 sg2: Spearman: skor ~ yaş | 0.343 | -0.114–0.671 | betimsel 0.101 |
+| Y5 sg: rank-biserial: kokain evet vs hayır | -0.174 | -0.510–0.174 | betimsel 0.329 |
+| Y5 sg: rank-biserial: esrar evet vs hayır | 0.092 | -0.304–0.470 | betimsel 0.633 |
+| Y5 sg: rank-biserial: alkol evet vs hayır | 0.016 | -0.344–0.368 | betimsel 0.937 |
+| Y5 cg: rank-biserial: tabaka 1 vs tabaka ≥ 2 | 0.024 | -0.291–0.319 | betimsel 0.880 |
+| Y5 cg: rank-biserial: alkol evet vs hayır | 0.090 | -0.235–0.420 | betimsel 0.636 |
+
+## Devam/bırak ölçütünün mekanik uygulaması
+
+- Y1a AUC = 0.7656; Y1a permütasyon p = 0.0010 (N = 1000); Y4c AUC = 0.7451.
+- Uygulanan kural: Kural 2: Y1a AUC 0.766 ≥ 0,70 ve p 0.0010 ≤ 0,01; Y4c AUC 0.745 ≥ 0,65.
+- **Sonuç: DEVAM.**
+
+## İddia kuralları
+
+- Y6 "bölge ortalaması örüntüyü siliyor": elemesiz sütunda kanal − bölge = SVC 0.096, LR 0.171; eşik ≥ 0,10 (ikisinde de) → **KULLANILMAZ**.
+- Y7 "ön bölgede yoğunlaşma": Y7'de küme p < 0,0125 ve C bloğu oranı > 0,5 olan küme sayısı 0 → **KULLANILMAZ**.
+- Ek kontrol Y6 kanal–SVC–elemesiz = Y1a: GEÇTİ (maks |fark| 0.0e+00).
+
+## Tanımdan sapmalar ve yorum gerektiren uygulama ayrıntıları
+
+1. Y1e uzun blok A: 07de'de A fonksiyonu yok. A, 07de.longblock_B ile aynı kesit/Welch/bantlarla, 07.subject_features'taki formülle (log10 bant gücü) YF betiğinde hesaplandı (B, 07de'den içe aktarıldı ve kayıtlı dosyalarla birebir aynı).
+2. Y9 5 kat: 04b.run_simple katsayısını modül sabiti NAIVE_FOLDS'tan alıyor; işçi süreçlerinde içe aktarılan modülde bu sabit 5 yapıldı. 04b dosyası değişmedi, kod kopyalanmadı.
+3. Y9 karıştırma: ortak tanımdaki M7.perm_labels(y, g, i) ve tohum M7.SEED + 900000 + 50 i kullanıldı (eski 04b sıfırı farklı üreteç kullanıyordu); SVM ve RF aynı karıştırmayı görür.
+4. Y6 eleme hücreleri: pipeline'ın başına SimpleImputer(medyan) her eleme hücresinde (kanal, bölge, global) eklendi; bölge/global matrislerinde NaN yoksa etkisizdir (NaN sayısı Y6 raporunda).
+5. Y6 referans satırı: 14 ROI özniteliğinde NaN olabileceği için (iaf_fooof) SimpleImputer(medyan) eklendi; sınıflandırıcı Y6'daki L2 LR tanımı (StandardScaler → SelectKBest aynı k ızgarası → LR, C ∈ {0,01; 0,1; 1; 10}); kişi başına tek satır. 03'teki class_weight='balanced' ve C ızgarası kullanılmadı.
+6. L2 LogisticRegression: max_iter = 10000 (tanımda belirtilmemişti); diğer parametreler sklearn 1.7.1 varsayılanı (lbfgs).
+7. Y3b GA: tanımda yöntem belirtilmemişti; Y3'ün ortak çok terimli bootstrap'ı (cg 66, sg2 24, hedef sg 45) uygulandı.
+8. Y4b: StandardScaler bütün sütunlarda (EEG + üç değişken), ardından SelectKBest yalnız EEG sütunlarında (EEGSelect); Y4c: Residualizer → StandardScaler → SelectKBest → SVC.
+9. Y5 rank-biserial r = 2U₁/(n₁n₂) − 1; pozitif = birinci alt grubun (kullanan; tabaka 1) skoru yüksek. Spearman bootstrap'ında kişi çiftleri, rank-biserial'de iki alt grup ayrı yeniden örneklendi.
+10. Y7: iki örneklem t eşit varyanslı (mne.stats.ttest_ind_no_p); küme Hedges g'si kişi başına küme kanalları ortalaması üzerinden; aynı seed her bant ve karşılaştırmada. Y7c arındırılmamış öznitelikle (tanımda arındırma yalnız Y7b için).
+11. Kişi sırası alfabetik (02 psd_full sırası); grup = kişi indeksi. Yöntem doğrulaması 07'nin kişi sırasıyla yapıldı (katlama kişi sırasına bağlıdır).
+12. Bootstrap uygulaması: her yinelemede rng.choice ile sınıf içi indeksler çekilip sayım ağırlığına çevrildi (aynı yeniden örneklem, 20 tekrar).
+13. Süre ölçümü (Aşama 2) permütasyon i = 0 ile, bütün aileler aynı anda çalışırken yapıldı; ölçüm sonuçları permütasyon checkpoint'ine yazılmadı.
+14. Permütasyonlar bittikten sonra (2026-12-05 08:25) bilgisayar dondu ve zorla yeniden başlatıldı. Bütün checkpoint'ler satır satır denetlendi (JSON ayrıştırma, NUL baytı, son satırın tamlığı, yinelenen ya da eksik permütasyon, sonlu olmayan değer): bozuk satır yok, sayılar tam (Y1a ve Y2 1000; Y1b–e, Y3b, Y4c, Y8a–b 200; Y9 200 × 1; gerçek 25 analiz × 20 tekrar). Yeniden hesaplanan permütasyon yok.
+

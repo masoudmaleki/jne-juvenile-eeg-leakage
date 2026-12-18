@@ -1,0 +1,7 @@
+v1.0.0/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+*.zip
+_yukle_*

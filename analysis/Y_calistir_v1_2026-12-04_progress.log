@@ -1,0 +1,175 @@
+2026-12-04 21:21:39  aşama timing; 25 analiz tanımı; Y6 NaN hücreleri {('kanal', 'yok'): 0, ('kanal', 'var'): 7872, ('bolge', 'yok'): 0, ('bolge', 'var'): 0, ('global', 'yok'): 0, ('global', 'var'): 0}; kişi başına dışlanan kanal medyanı 3 (maks 21)
+2026-12-04 21:21:39  [süre] 11 iş aynı anda (15 işçi)
+2026-12-04 21:24:12  [süre] bitti; duvar 153 s; Y1a 126 s; Y4c 135 s; Y2 150 s; Y1b 70 s; Y1c 69 s; Y1d 127 s; Y1e 118 s; Y3b 94 s; Y8a 110 s; Y8b 85 s; Y9 29 s
+2026-12-04 21:25:47  aşama real; 25 analiz tanımı; Y6 NaN hücreleri {('kanal', 'yok'): 0, ('kanal', 'var'): 7872, ('bolge', 'yok'): 0, ('bolge', 'var'): 0, ('global', 'yok'): 0, ('global', 'var'): 0}; kişi başına dışlanan kanal medyanı 3 (maks 21)
+2026-12-04 21:25:47  [gerçek] toplam 500, checkpoint'te 0, kalan 500
+2026-12-04 21:26:06  [gerçek] 40/500; geçen 0.3 dk
+2026-12-04 21:26:26  [gerçek] 80/500; geçen 0.7 dk
+2026-12-04 21:26:50  [gerçek] 120/500; geçen 1.1 dk
+2026-12-04 21:26:56  [gerçek] 160/500; geçen 1.2 dk
+2026-12-04 21:27:21  [gerçek] 200/500; geçen 1.6 dk
+2026-12-04 21:27:37  [gerçek] 240/500; geçen 1.8 dk
+2026-12-04 21:28:02  [gerçek] 280/500; geçen 2.3 dk
+2026-12-04 21:28:38  [gerçek] 320/500; geçen 2.9 dk
+2026-12-04 21:28:50  [gerçek] 360/500; geçen 3.1 dk
+2026-12-04 21:29:03  [gerçek] 400/500; geçen 3.3 dk
+2026-12-04 21:29:11  [gerçek] 440/500; geçen 3.4 dk
+2026-12-04 21:29:22  [gerçek] 480/500; geçen 3.6 dk
+2026-12-04 21:29:27  [gerçek] 500/500; geçen 3.7 dk
+2026-12-04 21:29:27  [gerçek] bitti; 3.7 dk
+2026-12-04 21:31:38  aşama perm; 25 analiz tanımı; Y6 NaN hücreleri {('kanal', 'yok'): 0, ('kanal', 'var'): 7872, ('bolge', 'yok'): 0, ('bolge', 'var'): 0, ('global', 'yok'): 0, ('global', 'var'): 0}; kişi başına dışlanan kanal medyanı 3 (maks 21)
+2026-12-04 21:31:38  [perm] Y1a: N = 1000, checkpoint'te 0, kalan 1000
+2026-12-04 21:31:38  [perm] Y4c: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:31:38  [perm] Y2: N = 1000, checkpoint'te 0, kalan 1000
+2026-12-04 21:31:38  [perm] Y1b: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:31:38  [perm] Y1c: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:31:38  [perm] Y1d: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:31:38  [perm] Y1e: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:31:38  [perm] Y3b: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:31:38  [perm] Y8a: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:31:38  [perm] Y8b: N = 200, checkpoint'te 0, kalan 200
+2026-12-04 21:37:11  [perm] 25/3600 bitti; geçen 0.09 sa, kalan ~13.22 sa
+2026-12-04 21:42:35  [perm] 50/3600 bitti; geçen 0.18 sa, kalan ~12.97 sa
+2026-12-04 21:45:35  [perm] 75/3600 bitti; geçen 0.23 sa, kalan ~10.93 sa
+2026-12-04 21:50:55  [perm] 100/3600 bitti; geçen 0.32 sa, kalan ~11.25 sa
+2026-12-04 21:56:18  [perm] 125/3600 bitti; geçen 0.41 sa, kalan ~11.43 sa
+2026-12-04 21:59:41  [perm] 150/3600 bitti; geçen 0.47 sa, kalan ~10.75 sa
+2026-12-04 22:04:43  [perm] 175/3600 bitti; geçen 0.55 sa, kalan ~10.79 sa
+2026-12-04 22:10:05  [perm] 200/3600 bitti; geçen 0.64 sa, kalan ~10.90 sa
+2026-12-04 22:13:24  [perm] 225/3600 bitti; geçen 0.70 sa, kalan ~10.44 sa
+2026-12-04 22:18:26  [perm] 250/3600 bitti; geçen 0.78 sa, kalan ~10.45 sa
+2026-12-04 22:23:45  [perm] 275/3600 bitti; geçen 0.87 sa, kalan ~10.50 sa
+2026-12-04 22:27:13  [perm] 300/3600 bitti; geçen 0.93 sa, kalan ~10.19 sa
+2026-12-04 22:32:16  [perm] 325/3600 bitti; geçen 1.01 sa, kalan ~10.18 sa
+2026-12-04 22:37:22  [perm] 350/3600 bitti; geçen 1.10 sa, kalan ~10.17 sa
+2026-12-04 22:41:05  [perm] 375/3600 bitti; geçen 1.16 sa, kalan ~9.95 sa
+2026-12-04 22:46:03  [perm] 400/3600 bitti; geçen 1.24 sa, kalan ~9.92 sa
+2026-12-04 22:51:02  [perm] 425/3600 bitti; geçen 1.32 sa, kalan ~9.89 sa
+2026-12-04 22:54:46  [perm] 450/3600 bitti; geçen 1.39 sa, kalan ~9.70 sa
+2026-12-04 22:59:51  [perm] 475/3600 bitti; geçen 1.47 sa, kalan ~9.67 sa
+2026-12-04 23:04:45  [perm] 500/3600 bitti; geçen 1.55 sa, kalan ~9.62 sa
+2026-12-04 23:08:36  [perm] 525/3600 bitti; geçen 1.62 sa, kalan ~9.47 sa
+2026-12-04 23:13:34  [perm] 550/3600 bitti; geçen 1.70 sa, kalan ~9.42 sa
+2026-12-04 23:18:24  [perm] 575/3600 bitti; geçen 1.78 sa, kalan ~9.36 sa
+2026-12-04 23:22:18  [perm] 600/3600 bitti; geçen 1.84 sa, kalan ~9.22 sa
+2026-12-04 23:27:18  [perm] 625/3600 bitti; geçen 1.93 sa, kalan ~9.18 sa
+2026-12-04 23:32:04  [perm] 650/3600 bitti; geçen 2.01 sa, kalan ~9.11 sa
+2026-12-04 23:35:53  [perm] 675/3600 bitti; geçen 2.07 sa, kalan ~8.97 sa
+2026-12-04 23:48:54  [perm] 700/3600 bitti; geçen 2.29 sa, kalan ~9.48 sa
+2026-12-04 23:51:46  [perm] 725/3600 bitti; geçen 2.34 sa, kalan ~9.26 sa
+2026-12-05 00:23:42  [perm] 750/3600 bitti; geçen 2.87 sa, kalan ~10.90 sa
+2026-12-05 00:29:02  [perm] 775/3600 bitti; geçen 2.96 sa, kalan ~10.78 sa
+2026-12-05 00:32:57  [perm] 800/3600 bitti; geçen 3.02 sa, kalan ~10.58 sa
+2026-12-05 00:43:17  [perm] 825/3600 bitti; geçen 3.19 sa, kalan ~10.74 sa
+2026-12-05 00:45:58  [perm] 850/3600 bitti; geçen 3.24 sa, kalan ~10.48 sa
+2026-12-05 00:50:54  [perm] 875/3600 bitti; geçen 3.32 sa, kalan ~10.34 sa
+2026-12-05 00:55:47  [perm] 900/3600 bitti; geçen 3.40 sa, kalan ~10.21 sa
+2026-12-05 00:58:39  [perm] 925/3600 bitti; geçen 3.45 sa, kalan ~9.98 sa
+2026-12-05 01:03:29  [perm] 950/3600 bitti; geçen 3.53 sa, kalan ~9.85 sa
+2026-12-05 01:08:20  [perm] 975/3600 bitti; geçen 3.61 sa, kalan ~9.72 sa
+2026-12-05 01:11:22  [perm] 1000/3600 bitti; geçen 3.66 sa, kalan ~9.52 sa
+2026-12-05 01:17:10  [perm] 1025/3600 bitti; geçen 3.76 sa, kalan ~9.44 sa
+2026-12-05 01:22:52  [perm] 1050/3600 bitti; geçen 3.85 sa, kalan ~9.36 sa
+2026-12-05 01:26:47  [perm] 1075/3600 bitti; geçen 3.92 sa, kalan ~9.21 sa
+2026-12-05 01:32:16  [perm] 1100/3600 bitti; geçen 4.01 sa, kalan ~9.12 sa
+2026-12-05 01:37:55  [perm] 1125/3600 bitti; geçen 4.10 sa, kalan ~9.03 sa
+2026-12-05 01:42:05  [perm] 1150/3600 bitti; geçen 4.17 sa, kalan ~8.89 sa
+2026-12-05 01:47:19  [perm] 1175/3600 bitti; geçen 4.26 sa, kalan ~8.80 sa
+2026-12-05 01:52:57  [perm] 1200/3600 bitti; geçen 4.36 sa, kalan ~8.71 sa
+2026-12-05 01:57:52  [perm] 1225/3600 bitti; geçen 4.44 sa, kalan ~8.60 sa
+2026-12-05 02:03:34  [perm] 1250/3600 bitti; geçen 4.53 sa, kalan ~8.52 sa
+2026-12-05 02:09:20  [perm] 1275/3600 bitti; geçen 4.63 sa, kalan ~8.44 sa
+2026-12-05 02:14:13  [perm] 1300/3600 bitti; geçen 4.71 sa, kalan ~8.33 sa
+2026-12-05 02:20:11  [perm] 1325/3600 bitti; geçen 4.81 sa, kalan ~8.26 sa
+2026-12-05 02:25:46  [perm] 1350/3600 bitti; geçen 4.90 sa, kalan ~8.17 sa
+2026-12-05 02:30:38  [perm] 1375/3600 bitti; geçen 4.98 sa, kalan ~8.06 sa
+2026-12-05 02:36:39  [perm] 1400/3600 bitti; geçen 5.08 sa, kalan ~7.99 sa
+2026-12-05 02:42:06  [perm] 1425/3600 bitti; geçen 5.17 sa, kalan ~7.90 sa
+2026-12-05 02:47:09  [perm] 1450/3600 bitti; geçen 5.26 sa, kalan ~7.80 sa
+2026-12-05 02:53:00  [perm] 1475/3600 bitti; geçen 5.36 sa, kalan ~7.72 sa
+2026-12-05 02:58:26  [perm] 1500/3600 bitti; geçen 5.45 sa, kalan ~7.63 sa
+2026-12-05 03:03:37  [perm] 1525/3600 bitti; geçen 5.53 sa, kalan ~7.53 sa
+2026-12-05 03:09:06  [perm] 1550/3600 bitti; geçen 5.62 sa, kalan ~7.44 sa
+2026-12-05 03:14:55  [perm] 1575/3600 bitti; geçen 5.72 sa, kalan ~7.36 sa
+2026-12-05 03:19:52  [perm] 1600/3600 bitti; geçen 5.80 sa, kalan ~7.25 sa
+2026-12-05 03:25:28  [perm] 1625/3600 bitti; geçen 5.90 sa, kalan ~7.17 sa
+2026-12-05 03:31:14  [perm] 1650/3600 bitti; geçen 5.99 sa, kalan ~7.08 sa
+2026-12-05 03:35:52  [perm] 1675/3600 bitti; geçen 6.07 sa, kalan ~6.98 sa
+2026-12-05 03:42:03  [perm] 1700/3600 bitti; geçen 6.17 sa, kalan ~6.90 sa
+2026-12-05 03:47:25  [perm] 1725/3600 bitti; geçen 6.26 sa, kalan ~6.81 sa
+2026-12-05 03:53:01  [perm] 1750/3600 bitti; geçen 6.36 sa, kalan ~6.72 sa
+2026-12-05 03:58:07  [perm] 1775/3600 bitti; geçen 6.44 sa, kalan ~6.62 sa
+2026-12-05 04:03:44  [perm] 1800/3600 bitti; geçen 6.54 sa, kalan ~6.54 sa
+2026-12-05 04:09:31  [perm] 1825/3600 bitti; geçen 6.63 sa, kalan ~6.45 sa
+2026-12-05 04:14:27  [perm] 1850/3600 bitti; geçen 6.71 sa, kalan ~6.35 sa
+2026-12-05 04:20:16  [perm] 1875/3600 bitti; geçen 6.81 sa, kalan ~6.27 sa
+2026-12-05 04:25:46  [perm] 1900/3600 bitti; geçen 6.90 sa, kalan ~6.18 sa
+2026-12-05 04:31:07  [perm] 1925/3600 bitti; geçen 6.99 sa, kalan ~6.08 sa
+2026-12-05 04:36:32  [perm] 1950/3600 bitti; geçen 7.08 sa, kalan ~5.99 sa
+2026-12-05 04:42:08  [perm] 1975/3600 bitti; geçen 7.18 sa, kalan ~5.90 sa
+2026-12-05 04:47:29  [perm] 2000/3600 bitti; geçen 7.26 sa, kalan ~5.81 sa
+2026-12-05 04:52:53  [perm] 2025/3600 bitti; geçen 7.35 sa, kalan ~5.72 sa
+2026-12-05 04:58:09  [perm] 2050/3600 bitti; geçen 7.44 sa, kalan ~5.63 sa
+2026-12-05 05:03:43  [perm] 2075/3600 bitti; geçen 7.53 sa, kalan ~5.54 sa
+2026-12-05 05:09:11  [perm] 2100/3600 bitti; geçen 7.63 sa, kalan ~5.45 sa
+2026-12-05 05:14:17  [perm] 2125/3600 bitti; geçen 7.71 sa, kalan ~5.35 sa
+2026-12-05 05:20:07  [perm] 2150/3600 bitti; geçen 7.81 sa, kalan ~5.27 sa
+2026-12-05 05:25:52  [perm] 2175/3600 bitti; geçen 7.90 sa, kalan ~5.18 sa
+2026-12-05 05:29:51  [perm] 2200/3600 bitti; geçen 7.97 sa, kalan ~5.07 sa
+2026-12-05 05:32:06  [perm] 2225/3600 bitti; geçen 8.01 sa, kalan ~4.95 sa
+2026-12-05 05:34:06  [perm] 2250/3600 bitti; geçen 8.04 sa, kalan ~4.82 sa
+2026-12-05 05:36:03  [perm] 2275/3600 bitti; geçen 8.07 sa, kalan ~4.70 sa
+2026-12-05 05:38:15  [perm] 2300/3600 bitti; geçen 8.11 sa, kalan ~4.58 sa
+2026-12-05 05:40:10  [perm] 2325/3600 bitti; geçen 8.14 sa, kalan ~4.47 sa
+2026-12-05 05:42:13  [perm] 2350/3600 bitti; geçen 8.18 sa, kalan ~4.35 sa
+2026-12-05 05:44:21  [perm] 2375/3600 bitti; geçen 8.21 sa, kalan ~4.24 sa
+2026-12-05 05:46:14  [perm] 2400/3600 bitti; geçen 8.24 sa, kalan ~4.12 sa
+2026-12-05 05:48:19  [perm] 2425/3600 bitti; geçen 8.28 sa, kalan ~4.01 sa
+2026-12-05 05:50:23  [perm] 2450/3600 bitti; geçen 8.31 sa, kalan ~3.90 sa
+2026-12-05 05:52:22  [perm] 2475/3600 bitti; geçen 8.35 sa, kalan ~3.79 sa
+2026-12-05 05:54:23  [perm] 2500/3600 bitti; geçen 8.38 sa, kalan ~3.69 sa
+2026-12-05 05:56:32  [perm] 2525/3600 bitti; geçen 8.42 sa, kalan ~3.58 sa
+2026-12-05 05:58:30  [perm] 2550/3600 bitti; geçen 8.45 sa, kalan ~3.48 sa
+2026-12-05 06:00:25  [perm] 2575/3600 bitti; geçen 8.48 sa, kalan ~3.38 sa
+2026-12-05 06:02:41  [perm] 2600/3600 bitti; geçen 8.52 sa, kalan ~3.28 sa
+2026-12-05 06:07:09  [perm] 2625/3600 bitti; geçen 8.59 sa, kalan ~3.19 sa
+2026-12-05 06:11:48  [perm] 2650/3600 bitti; geçen 8.67 sa, kalan ~3.11 sa
+2026-12-05 06:15:53  [perm] 2675/3600 bitti; geçen 8.74 sa, kalan ~3.02 sa
+2026-12-05 06:19:46  [perm] 2700/3600 bitti; geçen 8.80 sa, kalan ~2.93 sa
+2026-12-05 06:24:30  [perm] 2725/3600 bitti; geçen 8.88 sa, kalan ~2.85 sa
+2026-12-05 06:29:02  [perm] 2750/3600 bitti; geçen 8.96 sa, kalan ~2.77 sa
+2026-12-05 06:32:26  [perm] 2775/3600 bitti; geçen 9.01 sa, kalan ~2.68 sa
+2026-12-05 06:37:16  [perm] 2800/3600 bitti; geçen 9.09 sa, kalan ~2.60 sa
+2026-12-05 06:41:20  [perm] 2825/3600 bitti; geçen 9.16 sa, kalan ~2.51 sa
+2026-12-05 06:44:45  [perm] 2850/3600 bitti; geçen 9.22 sa, kalan ~2.43 sa
+2026-12-05 06:49:25  [perm] 2875/3600 bitti; geçen 9.30 sa, kalan ~2.34 sa
+2026-12-05 06:53:20  [perm] 2900/3600 bitti; geçen 9.36 sa, kalan ~2.26 sa
+2026-12-05 06:57:08  [perm] 2925/3600 bitti; geçen 9.43 sa, kalan ~2.18 sa
+2026-12-05 07:01:20  [perm] 2950/3600 bitti; geçen 9.50 sa, kalan ~2.09 sa
+2026-12-05 07:05:12  [perm] 2975/3600 bitti; geçen 9.56 sa, kalan ~2.01 sa
+2026-12-05 07:09:12  [perm] 3000/3600 bitti; geçen 9.63 sa, kalan ~1.93 sa
+2026-12-05 07:12:25  [perm] 3025/3600 bitti; geçen 9.68 sa, kalan ~1.84 sa
+2026-12-05 07:14:52  [perm] 3050/3600 bitti; geçen 9.72 sa, kalan ~1.75 sa
+2026-12-05 07:18:08  [perm] 3075/3600 bitti; geçen 9.78 sa, kalan ~1.67 sa
+2026-12-05 07:21:22  [perm] 3100/3600 bitti; geçen 9.83 sa, kalan ~1.59 sa
+2026-12-05 07:23:47  [perm] 3125/3600 bitti; geçen 9.87 sa, kalan ~1.50 sa
+2026-12-05 07:27:07  [perm] 3150/3600 bitti; geçen 9.92 sa, kalan ~1.42 sa
+2026-12-05 07:30:13  [perm] 3175/3600 bitti; geçen 9.98 sa, kalan ~1.34 sa
+2026-12-05 07:32:56  [perm] 3200/3600 bitti; geçen 10.02 sa, kalan ~1.25 sa
+2026-12-05 07:36:13  [perm] 3225/3600 bitti; geçen 10.08 sa, kalan ~1.17 sa
+2026-12-05 07:39:31  [perm] 3250/3600 bitti; geçen 10.13 sa, kalan ~1.09 sa
+2026-12-05 07:43:12  [perm] 3275/3600 bitti; geçen 10.19 sa, kalan ~1.01 sa
+2026-12-05 07:46:50  [perm] 3300/3600 bitti; geçen 10.25 sa, kalan ~0.93 sa
+2026-12-05 07:49:05  [perm] 3325/3600 bitti; geçen 10.29 sa, kalan ~0.85 sa
+2026-12-05 07:52:46  [perm] 3350/3600 bitti; geçen 10.35 sa, kalan ~0.77 sa
+2026-12-05 07:56:14  [perm] 3375/3600 bitti; geçen 10.41 sa, kalan ~0.69 sa
+2026-12-05 07:58:35  [perm] 3400/3600 bitti; geçen 10.45 sa, kalan ~0.61 sa
+2026-12-05 08:01:16  [perm] 3425/3600 bitti; geçen 10.49 sa, kalan ~0.54 sa
+2026-12-05 08:03:54  [perm] 3450/3600 bitti; geçen 10.54 sa, kalan ~0.46 sa
+2026-12-05 08:05:37  [perm] 3475/3600 bitti; geçen 10.57 sa, kalan ~0.38 sa
+2026-12-05 08:08:18  [perm] 3500/3600 bitti; geçen 10.61 sa, kalan ~0.30 sa
+2026-12-05 08:10:58  [perm] 3525/3600 bitti; geçen 10.66 sa, kalan ~0.23 sa
+2026-12-05 08:12:49  [perm] 3550/3600 bitti; geçen 10.69 sa, kalan ~0.15 sa
+2026-12-05 08:15:14  [perm] 3575/3600 bitti; geçen 10.73 sa, kalan ~0.08 sa
+2026-12-05 08:17:37  [perm] 3600/3600 bitti; geçen 10.77 sa, kalan ~0.00 sa
+2026-12-05 08:17:37  [perm] bitti; 10.77 sa

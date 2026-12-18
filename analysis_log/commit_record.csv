@@ -1,0 +1,26 @@
+commit,author_date,type,analyses,description_en
+e040d4c,2026-12-04T17:08:07+03:00,housekeeping,,Inventory of the saved files and a note opening this part of the analysis log
+f8dd968,2026-12-04T21:14:31+03:00,definition,Y-F; Y1–Y9,"Definitions of Y-F and Y1–Y9 and the continue/stop rule, before any result"
+1c2d6fd,2026-12-04T21:20:56+03:00,results,Y-F,"Y-F: features and their verification (script, features, verification files)"
+5b9b094,2026-12-05T15:49:52+03:00,code,Y1–Y4; Y6; Y8,"Common runner and report scripts, checkpoint of the observed runs, run-time measurement, interim report"
+35b8f60,2026-12-05T15:49:52+03:00,results,Y1,Y1 results
+9d9fadd,2026-12-05T15:49:53+03:00,results,Y2,Y2 results
+ded9243,2026-12-05T15:49:53+03:00,results,Y3,Y3 results
+6ae12ab,2026-12-05T15:49:53+03:00,results,Y4,Y4 results
+42e20d1,2026-12-05T15:49:53+03:00,results,Y5,Y5 script and results
+ae80cd8,2026-12-05T15:49:53+03:00,results,Y6,Y6 results
+b93023d,2026-12-05T15:49:54+03:00,results,Y7,Y7 script and results
+712a067,2026-12-05T15:49:54+03:00,results,Y8,Y8 results
+b6b7915,2026-12-05T15:49:54+03:00,results,Y9,Y9 script and results
+9eb6174,2026-12-05T15:49:54+03:00,results,Y1–Y9,"Summary: all p values, continue/stop decision (CONTINUE), claim rules for Y6 and Y7, deviations"
+56ed21f,2026-12-05T15:50:06+03:00,housekeeping,,Export of the commit history (internal)
+82aa163,2026-12-05T16:25:41+03:00,definition,Y5b; Y10; Y-EK,"Supplementary definitions: Y5b, Y10 and supplementary dumps, before running"
+2c57d28,2026-12-05T16:28:55+03:00,results,Y5b; Y-EK,Supplementary dumps and Y5b results
+16aeb6d,2026-12-05T16:32:52+03:00,results,Y10,Y10 script and results
+d894030,2026-12-05T16:33:09+03:00,housekeeping,,Export of the commit history (internal)
+b960ab0,2026-12-05T16:53:29+03:00,definition,figures; tables,"Definitions of the summary CSVs, tables and figures, before running"
+05137c2,2026-12-05T16:54:32+03:00,results,summary CSVs,Summary CSVs from saved results
+70f20ca,2026-12-05T16:57:08+03:00,outputs,tables,Tables generated from saved results
+829325b,2026-12-05T16:57:25+03:00,outputs,tables,Tables generated from saved results: × and ∈ written with their LaTeX equivalents in the notes
+5fdb4da,2026-12-05T17:01:41+03:00,outputs,figures,Figures generated from saved results
+58d5789,2026-12-05T17:01:51+03:00,housekeeping,,Export of the commit history (internal)

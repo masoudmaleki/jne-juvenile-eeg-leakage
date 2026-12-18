@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Cohort-transfer validation.}
+\label{tab:Table3}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+Transfer & Source AUC $\bar{S}$ (95\% CI) & Transfer AUC $\bar{T}$ (95\% CI) & p for $\bar{T}$ (N) & Transfer gap $\Delta$ (95\% CI) & Bootstrap p ($\Delta$ $\leq$ 0) & Retention ratio TRR (95\% CI) \\
+\midrule
+sg $\rightarrow$ sg2 & 0.77 (0.70--0.83) & 0.59 (0.47--0.70) & 0.094 (1000) & 0.18 (0.07--0.30) & 0.002 & 0.32 ($-$0.13--0.73) \\
+sg2 $\rightarrow$ sg & 0.57 (0.48--0.66) & 0.52 (0.45--0.59) & 0.403 (200) & 0.04 ($-$0.05--0.14) & 0.193 & -- \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize
+$\bar{S}$: mean over 100 folds of the AUC between held-out source offenders and held-out controls; $\bar{T}$: mean AUC between all target offenders (never used in training) and the same held-out controls; $\Delta$ = $\bar{S}$ $-$ $\bar{T}$; TRR = ($\bar{T}$ $-$ 0.5)/($\bar{S}$ $-$ 0.5). 95\% CI from a joint participant bootstrap with shared weights for controls, source and target offenders (2000 resamples); p for $\bar{T}$ from the label permutations of the source model.\\
+TRR is not interpretable when the source AUC is close to 0.5.\\
+For sg2 $\rightarrow$ sg, the nested AUC of the source model was 0.57 (0.48--0.66), p = 0.095 (200).
+\end{minipage}
+\end{table}

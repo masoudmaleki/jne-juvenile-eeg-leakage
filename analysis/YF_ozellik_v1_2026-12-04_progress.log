@@ -1,0 +1,5 @@
+2026-12-04 21:19:37  Y-F başladı
+2026-12-04 21:20:22  öznitelikler hesaplandı (0.7 dk): 135 kişi x 4 satır; kanal sırası aynı: 135/135
+2026-12-04 21:20:22  öznitelik doğrulaması: 07de_longblock_features/B: n=100, maks |fark| 0.00e+00; 07f_sg2_longblock_features/B: n=24, maks |fark| 0.00e+00; 07_features/A: n=100, maks |fark| 0.00e+00; 07_features/B: n=100, maks |fark| 0.00e+00; 07de_sg2_features/A: n=24, maks |fark| 0.00e+00; 07de_sg2_features/B: n=24, maks |fark| 0.00e+00 -> GEÇTİ
+2026-12-04 21:20:35  yöntem doğrulaması (13 s): (1) 100 kat, maks |fark| 0.00e+00 -> GEÇTİ; (2) 20 tekrar, maks |fark| 0.00e+00 -> GEÇTİ
+2026-12-04 21:20:35  rapor yazıldı: YF_dogrulama_v1_2026-12-04.md

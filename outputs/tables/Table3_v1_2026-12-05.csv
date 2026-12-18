@@ -1,0 +1,3 @@
+﻿Transfer,Source AUC S̄ (95% CI),Transfer AUC T̄ (95% CI),p for T̄ (N),Transfer gap Δ (95% CI),Bootstrap p (Δ ≤ 0),Retention ratio TRR (95% CI)
+sg → sg2,0.77 (0.70–0.83),0.59 (0.47–0.70),0.094 (1000),0.18 (0.07–0.30),0.002,0.32 (-0.13–0.73)
+sg2 → sg,0.57 (0.48–0.66),0.52 (0.45–0.59),0.403 (200),0.04 (-0.05–0.14),0.193,–

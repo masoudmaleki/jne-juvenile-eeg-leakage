@@ -1,0 +1,27 @@
+(1) mean: -0.020539 sohbet -0.020539 |fark| 2.8e-07
+(1) lo: -0.073098 sohbet -0.073098 |fark| 6.4e-08
+(1) hi: 0.029271 sohbet 0.029271 |fark| 4.6e-07
+(1) rep_min: -0.077104 sohbet -0.077104 |fark| 3.8e-07
+(1) rep_max: 0.031650 sohbet 0.031650 |fark| 1.7e-07
+(2) Y3 T_k < S_k: 97/100 sohbet 97/100
+(3) Y7 maks |g| 0.575650 (C29 theta) sohbet 0.575650; ilk 10 C 9 sohbet 9; ilk 20 C 13 sohbet 13
+analysis  n_folds  n_T_lt_S    S_min    S_max    T_min    T_max   SmT_min  SmT_max
+      Y3      100        97 0.420635 0.992063 0.259615 0.738095 -0.068376 0.357906
+     Y3b      100        62 0.230769 0.857143 0.350427 0.712821 -0.300855 0.346032
+test  band               scope  n_cells    mean_g     min_g     max_g  n_abs_ge_0_4  max_abs_g max_abs_g_cell  top10_C  top20_C
+  Y7 delta                bant      128  0.046584 -0.476034  0.558631             6        NaN            NaN     <NA>     <NA>
+  Y7 theta                bant      128 -0.193226 -0.575650  0.119455            11        NaN            NaN     <NA>     <NA>
+  Y7 alpha                bant      128 -0.063489 -0.423829  0.307501             3        NaN            NaN     <NA>     <NA>
+  Y7  beta                bant      128 -0.050555 -0.564896  0.196759             1        NaN            NaN     <NA>     <NA>
+ Y7b delta                bant      128  0.136135 -0.386052  0.654176            13        NaN            NaN     <NA>     <NA>
+ Y7b theta                bant      128 -0.059273 -0.395976  0.277419             0        NaN            NaN     <NA>     <NA>
+ Y7b alpha                bant      128 -0.109690 -0.500075  0.318945             3        NaN            NaN     <NA>     <NA>
+ Y7b  beta                bant      128 -0.139413 -0.578992  0.144239             3        NaN            NaN     <NA>     <NA>
+ Y7c delta                bant      128 -0.044718 -0.364456  0.328275             0        NaN            NaN     <NA>     <NA>
+ Y7c theta                bant      128  0.358789  0.053931  0.513366            35        NaN            NaN     <NA>     <NA>
+ Y7c alpha                bant      128 -0.395958 -0.695667 -0.188371            58        NaN            NaN     <NA>     <NA>
+ Y7c  beta                bant      128  0.494896  0.167081  0.766600           101        NaN            NaN     <NA>     <NA>
+  Y7  tümü test (kanal × bant)      512 -0.065172 -0.575650  0.558631            21   0.575650      C29 theta        9       13
+ Y7b  tümü test (kanal × bant)      512 -0.043060 -0.578992  0.654176            19   0.654176      C29 delta        7       11
+ Y7c  tümü test (kanal × bant)      512  0.103252 -0.695667  0.766600           194   0.766600        D2 beta        6        8
+Bütün sohbet değerleri tuttu.

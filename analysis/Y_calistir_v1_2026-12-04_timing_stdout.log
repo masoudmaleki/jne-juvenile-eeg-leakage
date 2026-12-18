@@ -1,0 +1,3 @@
+﻿2026-12-04 21:21:39  aşama timing; 25 analiz tanımı; Y6 NaN hücreleri {('kanal', 'yok'): 0, ('kanal', 'var'): 7872, ('bolge', 'yok'): 0, ('bolge', 'var'): 0, ('global', 'yok'): 0, ('global', 'var'): 0}; kişi başına dışlanan kanal medyanı 3 (maks 21)
+2026-12-04 21:21:39  [süre] 11 iş aynı anda (15 işçi)
+2026-12-04 21:24:12  [süre] bitti; duvar 153 s; Y1a 126 s; Y4c 135 s; Y2 150 s; Y1b 70 s; Y1c 69 s; Y1d 127 s; Y1e 118 s; Y3b 94 s; Y8a 110 s; Y8b 85 s; Y9 29 s
